@@ -1,4 +1,4 @@
-Welcome to the VRGame wiki!
+Welcome to the VR Evacuation Game wiki!
 
 This page is used for planning potential game mechanics and system design.
 
