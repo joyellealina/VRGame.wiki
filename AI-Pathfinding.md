@@ -15,5 +15,8 @@ The more complicated problem is finding the optimal path. The exhaustive approac
 A* is a computer algorithm that is widely used in pathfinding and graph traversal, the process of plotting an efficiently directed path between multiple points, called "nodes". It enjoys widespread use due to its performance and accuracy. However, in practical travel-routing systems, it is generally outperformed by algorithms which can pre-process the graph to attain better performance, although other work has found A* to be superior to other approaches
 ### Navigation Mesh
 The process of creating a NavMesh from the level geometry is called NavMesh Baking. The process collects the Render Meshes and Terrains of all Game Objects which are marked as Navigation Static, and then processes them to create a navigation mesh that approximates the walkable surfaces of the level.
+
+[Unity Tutorial](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html)
+
 # Unity Asset Research
-Polarith AI: https://assetstore.unity.com/packages/tools/ai/polarith-ai-free-movement-steering-92029
+[Polarith AI](https://assetstore.unity.com/packages/tools/ai/polarith-ai-free-movement-steering-92029)
