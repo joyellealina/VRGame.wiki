@@ -17,6 +17,5 @@ A* is a computer algorithm that is widely used in pathfinding and graph traversa
 The process of creating a NavMesh from the level geometry is called NavMesh Baking. The process collects the Render Meshes and Terrains of all Game Objects which are marked as Navigation Static, and then processes them to create a navigation mesh that approximates the walkable surfaces of the level.
 
 [Unity Tutorial](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html)
-
-# Unity Asset Research
 [Polarith AI](https://assetstore.unity.com/packages/tools/ai/polarith-ai-free-movement-steering-92029)
+[Unity Learn](https://unity3d.com/learn/tutorials/s/navigation?_ga=2.45737633.442710821.1522981401-86533916.1520456409)
